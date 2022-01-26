@@ -17,5 +17,6 @@ Aceleraciones subiendo:
 ![Subiendo](https://user-images.githubusercontent.com/91319740/151225546-811a79eb-47ae-4262-a4dc-e91d9b3c890a.png)
 
 Con estos datos se han definido los valores que permiten reconocer las actividades y se ha introducido en un código el cual crea una ventana de 80 muestras que se actualiza cada vez que hay 20 muestras nuevas, donde se calculan los valores y se envían a un servidor web el cual envía una request cada 500ms para actualizar la variable estado.
-[proyecto completo](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/blob/main/proyecto/completo)
+
+[Proyecto completo](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/blob/main/proyecto/completo)
 
