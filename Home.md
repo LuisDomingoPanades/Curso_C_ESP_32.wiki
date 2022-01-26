@@ -13,4 +13,4 @@ En este curso se han realizado unas prácticas trabajando conceptos como interru
 [Practica 5](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/tree/main/practica5)
 * Proyecto
 El proyecto consiste en crear mediante un ESP32 y un acelerómetro un dispositivo que permita detectar la actividad que se esta realizando (correr, andar, reposo, subir escaleras..) y que muestre el resultado en tiempo real a través de un Web server.
-Más información aquí:[proyecto](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/wiki/Proyecto)
+Más información aquí: [proyecto](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/wiki/Proyecto)
