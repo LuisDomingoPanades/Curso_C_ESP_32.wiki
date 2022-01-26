@@ -1,1 +1,3 @@
-aasdfasdsdaf
+* Lo primero que se ha realizado en el proyecto es la toma de datos para poder analizar posteriormente las actividades y poder extraer los valores que definen cada actividad. Para esto se ha utilizado un codigo el cual espera a recibir un mensaje enviado por el móvil a través de WIFI y empieza a tomar los datos del acelerómetro guardándolos en una tarjeta SD en un archivo llamado como la actividad que se está midiendo. [Toma de datos](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/blob/main/proyecto/toma%20de%20datos)
+
+* Una vez se tienen los datos se han representado en python mediante la librería matplotlib. [Representación de datos](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/blob/main/proyecto/representacion%20python)
