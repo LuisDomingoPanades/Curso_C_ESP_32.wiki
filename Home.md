@@ -12,3 +12,4 @@ En este curso se han realizado unas prácticas trabajando conceptos como interru
 5. Práctica 5: en esta práctica se ha trabajado con bluetooth, creando una comunicación con el móvil y creando un beacon con un contador como característica.
 [Practica 5](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/tree/main/practica5)
 * Proyecto
+El proyecto consiste en crear mediante un ESP32 y un acelerómetro un dispositivo que permita detectar la actividad que se esta realizando (correr, andar, reposo, subir escaleras..) y que muestre el resultado en tiempo real a través de un Web server.
