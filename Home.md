@@ -1,14 +1,14 @@
 Welcome to the Curso_Programacion_Arduino_2021 wiki!
 En este curso se han realizado unas prácticas trabajando conceptos como interrupciones, WIFI y Bluetooth además de realizar un proyecto.
 * Prácticas
-> Práctica 1: en esta práctica se ha trabajado con interrupciones, mensajes por UART y lectura de pines y configuración de PWM. 
+1. Práctica 1: en esta práctica se ha trabajado con interrupciones, mensajes por UART y lectura de pines y configuración de PWM. 
 [Practica 1](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/tree/main/practica1)
- > Práctica 2: en esta práctica se ha trabajado el sistema de interrupciones FREETOS. 
+2. Práctica 2: en esta práctica se ha trabajado el sistema de interrupciones FREETOS. 
 [Practica 2](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/tree/main/practica2)
-> Práctica 3: se ha trabajado con python y la librería matplotlib, leyendo los datos que llegan por el puerto serie, guardándolos en un archivo .txt y representándolos en gráficas.
+3. Práctica 3: se ha trabajado con python y la librería matplotlib, leyendo los datos que llegan por el puerto serie, guardándolos en un archivo .txt y representándolos en gráficas.
 [Practica 3](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/tree/main/practica3)
-> Práctica 4: en esta práctica se ha obtenido la hora de un servidor NTP, creado un Web server que muestra la hora, y utilizado FTP y MQTT para enviar datos. 
+4. Práctica 4: en esta práctica se ha obtenido la hora de un servidor NTP, creado un Web server que muestra la hora, y utilizado FTP y MQTT para enviar datos. 
 [Practica 4](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/tree/main/practica4)
-> Práctica 5: en esta práctica se ha trabajado con bluetooth, creando una comunicación con el móvil y creando un beacon con un contador como característica.
+5. Práctica 5: en esta práctica se ha trabajado con bluetooth, creando una comunicación con el móvil y creando un beacon con un contador como característica.
 [Practica 5](https://github.com/LuisDomingoPanades/Curso_C_ESP_32/tree/main/practica5)
 * Proyecto
